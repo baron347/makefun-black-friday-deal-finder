@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday &amp; Cyber Monday Deal Finder 2026</title>
+<meta name="description" content="45 real Black Friday and Cyber Monday deals checked on 27 Nov 2026, with an honest verdict on each one.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317130a'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23f2c14e' font-family='sans-serif' font-weight='bold'%3E%24%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY &middot; 27 NOV 2026 &middot; CYBER MONDAY 30 NOV</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on every one. No inflated “was” prices, no guesswork.</p>
+  </div>
+</header>
+
+<section class="how" aria-label="How this works">
+  <div class="how-inner">
+    <p><strong>How to read a deal:</strong> <span class="badge badge-newlow">NEW LOW</span> is the lowest price the source has ever tracked.
+    <span class="badge badge-strong">STRONG PRICE</span> is a big genuine drop.
+    <span class="badge badge-routine">ROUTINE SALE</span> is a modest, everyday sale price.
+    Every card names its store, its source and the time the price was checked.</p>
+  </div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-inner">
+    <label class="search-wrap"><span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, e.g. AirPods, OLED, Dyson…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category"><option value="">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="">All stores</option></select>
+    </label>
+    <label>Min. discount
+      <select id="mindiscount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<main>
+  <p id="stats" class="stats" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+</main>
+
+<footer>
+  <p>Prices checked <strong>27 Nov 2026, 15:10 WIB</strong> from the stores and deal sources named on each card. Prices can move or sell out — the store link shows the live price at that store.</p>
+  <p>DealHound is an independent deal finder. Store names belong to their owners; links go to the stores themselves.</p>
+</footer>
+</body>
+</html>

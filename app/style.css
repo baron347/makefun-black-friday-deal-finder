@@ -1,0 +1,87 @@
+:root {
+  --ink: #17130a;
+  --paper: #fffaf0;
+  --card: #ffffff;
+  --gold: #c98a04;
+  --gold-soft: #fdf0c8;
+  --red: #b3261e;
+  --green: #1d6b2f;
+  --amber: #8a5a00;
+  --muted: #6b6252;
+  --line: #e8ddc4;
+  --dark: #17130a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.45;
+}
+.masthead { background: var(--dark); color: #fffaf0; padding: 28px 16px 24px; }
+.masthead-inner { max-width: 1180px; margin: 0 auto; }
+.kicker { margin: 0 0 6px; letter-spacing: .14em; font-size: 12px; color: #f2c14e; font-weight: 700; }
+.masthead h1 { margin: 0; font-size: 44px; line-height: 1.05; letter-spacing: -1px; }
+.masthead h1::after { content: " \2022 2026"; color: #f2c14e; font-size: 22px; letter-spacing: 0; }
+.tagline { margin: 8px 0 0; max-width: 640px; color: #e8ddc4; font-size: 17px; }
+.how { background: var(--gold-soft); border-bottom: 1px solid var(--line); }
+.how-inner { max-width: 1180px; margin: 0 auto; padding: 12px 16px; font-size: 14px; }
+.how-inner p { margin: 0; }
+.controls { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 2px 8px rgba(23,19,10,.06); }
+.controls-inner {
+  max-width: 1180px; margin: 0 auto; padding: 12px 16px;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 10px; align-items: end;
+}
+.controls label { font-size: 12px; font-weight: 700; color: var(--muted); display: block; }
+.controls input, .controls select {
+  width: 100%; margin-top: 4px; padding: 9px 10px; font: inherit; font-size: 14px;
+  border: 1px solid #cbbf9d; border-radius: 8px; background: #fff; color: var(--ink);
+}
+.controls input:focus, .controls select:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+main { max-width: 1180px; margin: 0 auto; padding: 16px 16px 32px; }
+.stats { margin: 4px 0 14px; font-size: 14px; color: var(--muted); }
+.stats strong { color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 8px;
+}
+.card h2 { margin: 0; font-size: 16px; line-height: 1.3; }
+.meta { font-size: 12px; color: var(--muted); margin: 0; }
+.meta b { color: var(--ink); }
+.prices { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.now { font-size: 26px; font-weight: 800; color: var(--red); }
+.was { font-size: 14px; color: var(--muted); text-decoration: line-through; }
+.off {
+  font-size: 13px; font-weight: 800; color: #fff; background: var(--red);
+  border-radius: 6px; padding: 2px 7px;
+}
+.badge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .06em; border-radius: 6px; padding: 3px 8px; }
+.badge-newlow { background: #d9f0dd; color: var(--green); }
+.badge-strong { background: #fff0bf; color: var(--amber); }
+.badge-routine { background: #eee8da; color: var(--muted); }
+.badge-inflated { background: #fbdcdc; color: var(--red); }
+.evidence { margin: 0; font-size: 13px; color: #4a4232; }
+.source { margin: 0; font-size: 12px; color: var(--muted); }
+.buy {
+  margin-top: auto; display: inline-block; text-align: center; text-decoration: none;
+  background: var(--dark); color: #fffaf0; font-weight: 700; font-size: 14px;
+  padding: 10px 12px; border-radius: 8px;
+}
+.buy:hover, .buy:focus { background: #3a2f14; }
+.empty { text-align: center; color: var(--muted); padding: 32px 0; }
+footer { border-top: 1px solid var(--line); padding: 18px 16px 28px; color: var(--muted); font-size: 13px; }
+footer p { max-width: 1180px; margin: 4px auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 900px) {
+  .controls-inner { grid-template-columns: 1fr 1fr; }
+  .search-wrap { grid-column: 1 / -1; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .masthead h1 { font-size: 34px; }
+}
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; }
+  .controls-inner { grid-template-columns: 1fr; }
+  .masthead h1 { font-size: 30px; }
+}
